@@ -3,7 +3,7 @@
 
 switch skins and capes **in-game**, without leaving your world. pick one in a small window, see it on your character right away, and keep it in sync with the official minecraft launcher.
 
-**repository:** https://github.com/editora3am/spare-clothes-repository
+**repository:** https://github.com/editora3am/spare-clothes
 
 ## requirements
 

@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36598005/README.md)[Uploading README# spare clothes
 
 switch skins and capes **in-game**, without leaving your world. pick one in a small window, see it on your character right away, and keep it in sync with the official minecraft launcher.
 

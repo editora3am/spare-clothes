@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "spareclothes",
+	"version": "${version}",
+	"name": "spare clothes",
+	"description": "switch skins and capes inside the world, without leaving the game. supports official launcher, skins/ and capes/ folders, optifine capes, tlauncher.",
+	"authors": [
+		"editora3am"
+	],
+	"contact": {
+		"homepage": "https://github.com/editora3am/spare-clothes-repository",
+		"sources": "https://github.com/editora3am/spare-clothes-repository",
+		"issues": "https://github.com/editora3am/spare-clothes-repository/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/spareclothes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"editora3am.spareclothes.SpareClothes"
+		],
+		"client": [
+			"editora3am.spareclothes.client.SpareClothesClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "spareclothes.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

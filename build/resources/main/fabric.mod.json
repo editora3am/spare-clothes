@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "spareclothes",
+	"version": "2.2.0",
+	"name": "spare clothes",
+	"description": "switch skins inside the world, without leaving the game. reads the .png files in the skins/ folder. no internet, no account access.",
+	"authors": [
+		"editora3am"
+	],
+	"contact": {
+		"homepage": "https://github.com/editora3am/spare-clothes",
+		"sources": "https://github.com/editora3am/spare-clothes",
+		"issues": "https://github.com/editora3am/spare-clothes/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/spareclothes/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"editora3am.spareclothes.SpareClothes"
+		],
+		"client": [
+			"editora3am.spareclothes.client.SpareClothesClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "spareclothes.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
